@@ -1,0 +1,213 @@
+/* === Base Page === */
+.tax-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+  text-align: center;
+  padding: 5rem 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* === Title + Subtitle === */
+.tax-title {
+  font-size: 2rem; /* Slightly bigger */
+  font-weight: 800;
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.tax-subtitle {
+  font-size: 1rem;
+  color: #4b5563;
+  font-style: italic;
+}
+
+/* === Heading === */
+.tax-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2563eb;
+  margin: 2rem 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* === Section Titles === */
+.tax-section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+.tax-section-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #2563eb;
+  display: block;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+/* === Box / Card === */
+.tax-box {
+  max-width: 40rem;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.tax-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* === Taxpayer Info Card === */
+.taxpayer-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.taxpayer-card strong {
+  color: #1e40af;
+}
+
+/* === Calculation Card === */
+.calc-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+.calc-card:hover {
+  background: #f8fafc;
+}
+
+/* === Rows === */
+.calc-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35rem 0;
+  border-bottom: 1px dashed #e5e7eb;
+}
+.calc-row:last-child {
+  border-bottom: none;
+}
+.calc-row span:first-child {
+  font-weight: 600;
+  color: #374151;
+}
+.calc-row span:last-child {
+  font-weight: 500;
+  color: #111827;
+}
+
+/* === Total Highlight === */
+.calc-row.total {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+.calc-row.total span:last-child {
+  color: #dc2626;
+  font-weight: 800;
+}
+
+/* === Formula Note === */
+.formula {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #4b5563;
+  text-align: center;
+}
+
+/* === Placeholder === */
+.tax-placeholder {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* === Navigation Buttons === */
+.navigation-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.back-btn {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 180px;
+  justify-content: center;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+.back-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.back-btn.secondary {
+  background: linear-gradient(135deg, #6b7280, #4b5563);
+  box-shadow: 0 4px 12px rgba(107, 114, 128, 0.3);
+}
+
+.back-btn.secondary:hover {
+  background: linear-gradient(135deg, #4b5563, #374151);
+  box-shadow: 0 8px 20px rgba(107, 114, 128, 0.4);
+}
+
+.btn-icon {
+  font-size: 1.1rem;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+}
+
+.btn-text {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color:white
+}
+
+/* Responsive design */
+@media (max-width: 640px) {
+  .navigation-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .back-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}

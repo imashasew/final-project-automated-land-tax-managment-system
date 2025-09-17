@@ -1,0 +1,236 @@
+.branches-page {
+  background-color: #ffffff;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Search bar container */
+.search-bar {
+  background-color: #2b2e83;
+  height: 5rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+.search-wrapper {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-input {
+  border: none;
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  outline-offset: 2px;
+}
+
+.search-input:focus {
+  outline: 2px solid #2b2e83;
+}
+
+.search-button {
+  background-color: #fff;
+  color: #2b2e83;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  border: 1px solid #2b2e83;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-button:hover {
+  background-color: #f3f4f6;
+}
+
+/* Main content styling */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  flex: 1;
+}
+
+/* Title */
+.title {
+  color: #2b2e83;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* Branch list */
+.branches-list {
+  width: 100%;
+  max-width: 64rem; /* 1024px */
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Branch item */
+.branch-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e6eaff;
+  background-color: #f6f8ff;
+  color: #2b2e83;
+}
+
+/* First branch has special border and background */
+.first-branch {
+  border-color: #2b2e83;
+  background-color: #ffffff;
+}
+
+/* Individual branch columns */
+.branch-id {
+  width: 4rem;
+  font-weight: 600;
+}
+
+.branch-name {
+  width: 33.3333%;
+  font-weight: 500;
+}
+
+.branch-address {
+  width: 33.3333%;
+}
+
+.branch-contact {
+  width: 25%;
+}
+
+/* Branch Item Hover Effect */
+.branch-item:hover {
+  background-color: #e0f7fa;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(43, 46, 131, 0.1);
+  transition: all 0.2s ease;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 1rem;
+  padding: 0;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  animation: modalSlideIn 0.3s ease-out;
+  overflow: hidden;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #2b2e83, #6c63ff);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.modal-icon {
+  margin: 0 auto 1rem;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.modal-body {
+  padding: 2rem;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #2b2e83;
+  min-width: 120px;
+  margin-right: 1rem;
+}
+
+.detail-value {
+  color: #4b5563;
+  text-align: right;
+  flex: 1;
+  word-break: break-word;
+}
+
+.modal-footer {
+  padding: 1rem 2rem 2rem;
+  text-align: center;
+}
+
+.modal-button {
+  background: linear-gradient(to right, #2b2e83, #6c63ff);
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-size: 1rem;
+}
+
+.modal-button:hover {
+  background: linear-gradient(to right, #232661, #5750d1);
+}
+
+.modal-button:active {
+  transform: translateY(1px);
+}
